@@ -10,20 +10,19 @@ Redshade
 - Offline location map. Drop a pin, enter coordinates or choose a saved location. Redshade makes no network requests. Fixed hours work without a location.
 - Temporary suspension. Restore the original colors for 30 minutes, one hour or two hours. The controller resumes adjustments even if you close Settings and the tray.
 - Desktop integration. Open Settings from the applications menu or inside Xfce Settings Manager. Use the tray to suspend adjustments, resume them or inspect the active outputs.
-<!-- Each screenshot below is independent. Remove the surrounding comment lines when its PNG is in the repository. -->
-<!--
+
 ### Manage Locations
 
 ![Manage Locations with the ordered list of saved places](screenshots/locations.png)
---><!--
+
 ### Edit Location
 
 ![Edit Location with an offline map, coordinates and time zone selector](screenshots/map.png)
---><!--
+
 ### Tray menu
 
 ![Redshade tray menu with suspension intervals](screenshots/tray.png)
---><!--
+
 ### Controller information
 
 ![Redshade help on all sections of the configuration dialog](screenshots/help.png)
