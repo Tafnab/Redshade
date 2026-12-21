@@ -58,6 +58,8 @@ install: all
 	install -d "$(BINDIR)" "$(SHARE)/applications" "$(SHARE)/doc/redshade"
 	install -m755 $(BINS) "$(BINDIR)"
 	install -m644 $(APPS) "$(SHARE)/applications"
+	install -Dm644 packaging/kde/redshade.desktop \
+		"$(SHARE)/plasma/systemsettings/externalmodules/redshade.desktop"
 	install -m644 LICENSE README.md PACKAGING.md common/NOTICE "$(SHARE)/doc/redshade"
 	install -m644 data/README.md "$(SHARE)/doc/redshade/map-data.md"
 	@set -e; for icon in icons/*/apps/*; do install -Dm644 "$$icon" "$(SHARE)/icons/hicolor/$${icon#icons/}"; done
@@ -65,6 +67,7 @@ install: all
 uninstall:
 	@set -e; for bin in $(BINS); do rm -f "$(BINDIR)/$$bin"; done
 	@for app in $(APPS); do rm -f "$(SHARE)/applications/$$app"; done
+	rm -f "$(SHARE)/plasma/systemsettings/externalmodules/redshade.desktop"
 	@for icon in icons/*/apps/*; do rm -f "$(SHARE)/icons/hicolor/$${icon#icons/}"; done
 	@for doc in LICENSE NOTICE README.md PACKAGING.md map-data.md; do rm -f "$(SHARE)/doc/redshade/$$doc"; done
 	@if test -z "$(DESTDIR)" && command -v gtk-update-icon-cache >/dev/null; then gtk-update-icon-cache -q -t -f "$(SHARE)/icons/hicolor" || :; fi
