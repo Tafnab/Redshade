@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Redshade Tray
+Comment=Start the Redshade controller and show the tray menu
+Exec=redshade-gtk --start
+Icon=redshade
+Terminal=false
+Categories=GTK;Utility;
+StartupNotify=false

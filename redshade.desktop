@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Redshade Settings
+Comment=Configure screen color temperature, brightness and gamma by time of day
+Exec=redshade
+Icon=redshade
+Terminal=false
+Categories=GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-HardwareSettings;
+X-XfcePluggable=true
+StartupNotify=false
