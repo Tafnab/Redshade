@@ -16,6 +16,7 @@ Redshade automatically adjusts monitor color temperature, brightness and gamma f
 - **Saved locations.** Switch between saved locations using a drop-down menu.
 - **Temporary suspension and live previews.** Pause adjustments or preview day and night settings before saving them.
 - **Desktop tray icon.** Open the configuration dialog, suspend or resume adjustments, or inspect the active configuration.
+- **Redshade Daemon.** Our fabulous redshade daemon knows all the tricks, especially for idependent monitors.  You can even HUP the daemon to reread the configuration.
 
 ## Screenshots
 
