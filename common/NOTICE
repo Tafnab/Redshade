@@ -1,0 +1,5 @@
+Redshade 1.0 — MIT-licensed independent C++ implementation.
+The current whitepoint calculation integrates Planck radiation with published mathematical
+CIE observer fits (Wyman, Sloan, Shirley, JCGT 2(2), 2013, equation 4) and
+uses the standard linear sRGB matrix. 
+

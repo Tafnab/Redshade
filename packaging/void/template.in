@@ -1,0 +1,21 @@
+# Redshade local recipe
+pkgname=redshade
+version=1.0
+revision=2
+build_style=gnu-makefile
+make_use_env=yes
+make_check_target=test
+hostmakedepends="pkg-config"
+makedepends="gtkmm-devel gtk+3-devel glib-devel cairo-devel libX11-devel libXrandr-devel kernel-libc-headers"
+checkdepends="tzdata"
+depends="gtkmm gtk+3 glib>=2.68 glibmm atkmm pangomm libsigc++ cairo libX11 libXrandr libstdc++ libgcc tzdata hicolor-icon-theme"
+short_desc="GTK monitor color controls for X11"
+maintainer="Redshade local build <root@localhost>"
+license="MIT"
+homepage="file:///usr/share/doc/redshade/README.md"
+distfiles="file://${FILESDIR}/${pkgname}-${version}.tar.gz"
+checksum=@SHA256@
+
+post_install() {
+    vlicense LICENSE
+}

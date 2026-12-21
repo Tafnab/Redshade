@@ -1,0 +1,16 @@
+Source: redshade
+Section: x11
+Priority: optional
+Maintainer: Redshade local build <root@localhost>
+Build-Depends: debhelper-compat (= 13), g++, make, pkg-config, linux-libc-dev,
+ libgtkmm-3.0-dev (>= 3.24), libgtk-3-dev (>= 3.24),
+ libglib2.0-dev (>= 2.68), libcairo2-dev, libx11-dev, libxrandr-dev, tzdata
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: redshade
+Architecture: linux-any
+Depends: ${shlibs:Depends}, ${misc:Depends}, tzdata, hicolor-icon-theme
+Description: GTK display color controls for X11
+ Redshade includes a GTK editor, an XRandR controller and a tray.
+ It supports per-output schedules and includes an offline map.

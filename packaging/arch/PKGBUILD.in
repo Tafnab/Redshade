@@ -1,0 +1,26 @@
+pkgname=redshade
+pkgver=1.0
+pkgrel=2
+pkgdesc="GTK monitor color controls for X11"
+arch=('x86_64')
+license=('MIT')
+depends=('glibc' 'libgcc' 'libstdc++' 'gtkmm3' 'gtk3' 'glib2>=2.68' 'glibmm'
+         'atkmm' 'pangomm' 'libsigc++' 'cairo' 'libx11' 'libxrandr'
+         'tzdata' 'hicolor-icon-theme')
+makedepends=('pkgconf' 'linux-api-headers' 'make' 'gcc')
+source=("$pkgname-$pkgver.tar.gz")
+sha256sums=('@SHA256@')
+
+build() {
+    make -C "$pkgname-$pkgver"
+}
+
+check() {
+    make -C "$pkgname-$pkgver" test
+}
+
+package() {
+    cd "$pkgname-$pkgver"
+    make install PREFIX=/usr DESTDIR="$pkgdir"
+    install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
