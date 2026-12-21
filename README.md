@@ -4,6 +4,10 @@
 
 Redshade automatically adjusts monitor color temperature, brightness and gamma for day and night on Linux X11 desktops. It supports independent monitor profiles, solar and fixed schedules, an offline location map and live previews.
 
+Originally, I was using Redshift for color changes. You had to be an expert on the configuration file format to get it to work. After several years of using a Yad configuration dialog which occasionally blew away my configuration, I switched to proper C++/C for the configuration editor, but also had to write a new daemon to deal with the new options.
+
+Hopefully, this works out better for everyone.
+
 ![Redshade Settings with separate day and night controls and a dawn and dusk schedule](screenshots/settings.png)
 
 ## Features
