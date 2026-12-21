@@ -1,9 +1,7 @@
 Redshade
 <img src="icons/128x128/apps/redshade.png" align="right" width="88" alt="">Night time automatic adjustment of monitor color temperature, brightness and gamma adjustment for Linux X11 desktops. Independent monitor profiles, solar and fixed schedules, offline location map and live previews.
 
-For example, keep a photo editing display at 6500 K while a second screen fades to 3500 K for evening reading. Preview either setting for 15 seconds before saving it.
-<!-- Main screenshot. Save screenshots/settings.png and remove the comment delimiters around the next image. -->
-<!--
+
 ![Redshade Settings with separate day and night controls and a dawn and dusk schedule](screenshots/settings.png)
 -->Features
 - Independent monitors. Use Identify to match connector names to screens. Switch back to a common profile at any time without losing individual settings.
