@@ -5,6 +5,7 @@
   </defs>
   <path fill="#28324a" stroke="#e6e8ee" stroke-width="2" d="M50 94h28l2 12h14a5 5 0 0 1 0 10H34a5 5 0 0 1 0-10h14Z"/>
   <rect x="2" y="11" width="124" height="87" rx="15" fill="#222c43" stroke="#f1f4f8" stroke-width="2"/>
+  <rect x="5" y="14" width="118" height="81" rx="12" fill="#804628"/>
   <g clip-path="url(#screen)">
     <rect x="12" y="21" width="104" height="67" fill="url(#sky)"/>
     <path fill="#fff6c6" d="M30 65a34 34 0 0 1 68 0Z"/><path fill="#78223b" d="M12 70h104v18H12z"/><path fill="#ffd27b" d="M44 75h40l-9 6H53z"/>
